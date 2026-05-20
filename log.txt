@@ -1,0 +1,967 @@
+php-crm-mini git:main  
+❯ brew install php
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Auto-updated Homebrew!
+==> Updated Homebrew from 637bc60a16 to 1f29e9ca48.
+Updated 1 tap (homebrew/core).
+
+You have 82 outdated formulae and 7 outdated casks installed.
+
+Warning: You are using macOS 12.
+We (and Apple) do not provide support for this old version.
+You may have better luck with MacPorts which supports older versions of macOS:
+  https://www.macports.org
+
+This is a Tier 3 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-3
+You can report issues with Tier 3 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+Inspect the formula dependency plan before installing with `brew install --ask`.
+Enable ask mode by setting `HOMEBREW_ASK=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Fetching downloads for: php
+✔︎ API Source php.rb                                                       Verified     14.0KB/ 14.0KB
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/097827e901badc8c1e7c8c94ab0170f834f7b9d81747e22b3769c3d006f59f63--apr.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/29ae22b6f80bcbda14668c07803d61cf157b2f4b826b02219f4124756a2637b1--m4.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/6ff7b2f1c4919b9a0d9f5999810c83d971fb2762e805a2479f0bd94890a67937--autoconf.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/ba4320adf132aa23b2b239d46b303ff9282c82e2cda4324101f70ad54bb1cbe2--brotli.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/98aefb6db5a225d26581db625b060716bd53f575b57bb87eaff748126f95d15a--libnghttp2.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/61c71191a27d00af0ab64b1ba99ee95119fb3f37662317e52bd8a89623025a14--libnghttp3.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/1efaa0e42d9267559e1eeba9f63f9ca708010bceb48efbdb4262144385743801--libngtcp2.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/92206d1e368fed5fb9333333b91d23f753456d816b8e90df71b43dd0e8bd613f--libssh2.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/984c983db08289f72d1c1ae2f657de93a38fb3f45f643ea71fef6f8a7d76fe69--libidn2.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/871f94fd72a94208ae89f3fb6ab44d16a9528e10a06687a7b2e56394546c7d5e--curl.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/667d81dded1d8797e2dca9af54b59b86155badf7ed6ab70b277d3ae467e13dfa--unixodbc.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/8adafd10f77c68cc8cea0e4a0cc564db6ad086449db5dc91b6856d947df20341--freetds.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/683f1c852d298e11c56afd34858bb67084c30a8c68342d08c89f83dc7d9f3dfc--jpeg-turbo.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/703c4b1a81682a6455ee9fa59c57d3e986ac7015ebab22ade04283a746a15aa2--sqlite.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/32880a3e20d12d5c29837a9098e7535f439cc0197d1efd6c88f1c48d55cd1d5a--expat.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/d961033e2d2fed43d7e619c5a705c8caa710bc8e04382fb2245b3ac4bb7ea29b--python@3.14.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/a08caf6ccfcbb0c4bf891db987bc9dc8abc94c5cc26ac174cb717fb409366b87--libvmaf.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/eef0349ef9ac8d2492362fd7ba6a69d3f5a9827e53befdfaf1d54d960508199c--aom.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/828d32c66ab87bbcbdd6cb880f05f516bf60b956c4c14ed23e83cadf72e42035--dav1d.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/86ccc4b45eb3b65d128e61b1ff1e7406ce07f6a5d6eb5c53ad27037aece73d0c--libavif.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/bca1e3b58dad40bf6aaa55202e90ddcc18c3c1202b5a1f19e46cac2aa41e7107--libtiff.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/2e307dff7f9f3375ba9bb103386a42b011f7e1f43cf37747d214ad3adbb15b98--giflib.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/7ea805ba8a15e8025183959285643b1be0a8d0b76df86c29a58ad2ad62ab5fb0--webp.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/972734b32626fcc42470a70c7361e5cfb0562573fb08f44be7a255a907230c14--krb5.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/ea8282c408d8731e0a4cd58c346d61d27d839e154772135035151b74a1a3e15e--libpq.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/7ef321f36234e2d40192c8a4e17bab724a1e78d202be293a72ecd166ee58156e--libsodium.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/b696637bd0bdd274170cb105b8625653ad3b505a4677de5e7e74cfb8bd74f113--libzip.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/ed7b9125375b35ec2fd565e386678bac56e967db1df87e709fe6ea396263b955--net-snmp.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/0e351c1a1e115da256c4ef610d35573a5a787d867f6d0dfecf86fc5f6bfd927c--openldap.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/3e816fd3a35d52a595c7b79dba9f
+Already downloaded: /Users/macbook/Library/Caches/Homebrew/downloads/f1e99ce05de11af62adfbc5f6ba0a13a1e12f1faa6f54c99995323bed9362b0e--httpd.rb
+✔︎ API Source apr.rb                                                       Verified      2.5KB/  2.5KB
+✔︎ Formula apr (1.7.6)                                                     Verified    899.7KB/899.7KB
+✔︎ Bottle ca-certificates (2026-05-14)                                     Downloaded  112.1KB/112.1KB
+✔︎ Bottle apr-util (1.6.3_1)                                               Downloaded  242.5KB/242.5KB
+✔︎ API Source m4.rb                                                        Verified      1.6KB/  1.6KB
+✔︎ API Source autoconf.rb                                                  Verified      2.5KB/  2.5KB
+✔︎ Formula autoconf (2.73)                                                 Verified      2.2MB/  2.2MB
+✔︎ API Source brotli.rb                                                    Verified      2.1KB/  2.1KB
+✔︎ Formula brotli (1.2.0)                                                  Verified    646.3KB/646.3KB
+✔︎ API Source libnghttp2.rb                                                Verified      2.6KB/  2.6KB
+✔︎ Formula libnghttp2 (1.69.0)                                             Verified      2.7MB/  2.7MB
+✔︎ API Source libnghttp3.rb                                                Verified      1.9KB/  1.9KB
+✔︎ Formula libnghttp3 (1.15.0)                                             Verified    408.7KB/408.7KB
+✔︎ API Source libngtcp2.rb                                                 Verified      9.1KB/  9.1KB
+✔︎ Formula libngtcp2 (1.22.1)                                              Verified    692.9KB/692.9KB
+✔︎ API Source libssh2.rb                                                   Verified      2.5KB/  2.5KB
+✔︎ Formula libssh2 (1.11.1)                                                Verified      1.1MB/  1.1MB
+✔︎ API Source libidn2.rb                                                   Verified      2.9KB/  2.9KB
+✔︎ Formula libidn2 (2.3.8)                                                 Verified      2.2MB/  2.2MB
+✔︎ API Source curl.rb                                                      Verified      4.7KB/  4.7KB
+✔︎ Formula curl (8.20.0)                                                   Verified      3.3MB/  3.3MB
+✔︎ API Source unixodbc.rb                                                  Verified      1.8KB/  1.8KB
+✔︎ Formula unixodbc (2.3.14)                                               Verified      1.8MB/  1.8MB
+✔︎ API Source freetds.rb                                                   Verified      2.0KB/  2.0KB
+✔︎ Formula freetds (1.5.18)                                                Verified      3.9MB/  3.9MB
+✔︎ API Source jpeg-turbo.rb                                                Verified      3.4KB/  3.4KB
+✔︎ Formula jpeg-turbo (3.1.4.1)                                            Verified      2.5MB/  2.5MB
+✔︎ API Source sqlite.rb                                                    Verified      3.4KB/  3.4KB
+✔︎ Formula sqlite (3.53.1)                                                 Verified      3.3MB/  3.3MB
+✔︎ API Source expat.rb                                                     Verified      2.8KB/  2.8KB
+✔︎ Formula expat (2.8.1)                                                   Verified    512.2KB/512.2KB
+✔︎ API Source python@3.14.rb                                               Verified     23.7KB/ 23.7KB
+✔︎ Resource python@3.14--flit-core                                         Verified     53.7KB/ 53.7KB
+✔︎ Resource python@3.14--packaging                                         Verified    228.1KB/228.1KB
+✔︎ Resource python@3.14--pip                                               Verified      1.8MB/  1.8MB
+✔︎ Resource python@3.14--wheel                                             Verified     63.9KB/ 63.9KB
+✔︎ Patch 3.13-sysconfig.diff                                               Verified      1.8KB/  1.8KB
+✔︎ Formula python@3.14 (3.14.5)                                            Verified     31.2MB/ 31.2MB
+✔︎ API Source libvmaf.rb                                                   Verified      1.8KB/  1.8KB
+✔︎ Formula libvmaf (3.1.0)                                                 Verified     18.2MB/ 18.2MB
+✔︎ API Source aom.rb                                                       Verified      2.4KB/  2.4KB
+✔︎ API Source dav1d.rb                                                     Verified      1.9KB/  1.9KB
+✔︎ Formula dav1d (1.5.3)                                                   Verified      1.2MB/  1.2MB
+✔︎ API Source libavif.rb                                                   Verified      2.6KB/  2.6KB
+✔︎ Resource libavif--libargparse                                           Verified     22.4KB/ 22.4KB
+✔︎ Formula libavif (1.4.1)                                                 Verified     14.5MB/ 14.5MB
+✔︎ API Source libtiff.rb                                                   Verified      2.3KB/  2.3KB
+✔︎ Formula libtiff (4.7.1)                                                 Verified      4.0MB/  4.0MB
+✔︎ API Source giflib.rb                                                    Verified      1.7KB/  1.7KB
+✔︎ Formula giflib (6.1.3)                                                  Verified    470.6KB/470.6KB
+✔︎ API Source webp.rb                                                      Verified      2.5KB/  2.5KB
+✔︎ Formula webp (1.6.0)                                                    Verified      4.3MB/  4.3MB
+✔︎ Bottle Manifest gd (2.3.3_6)                                            Downloaded   36.2KB/ 36.2KB
+✔︎ Bottle gd (2.3.3_6)                                                     Downloaded  309.0KB/309.0KB
+✔︎ API Source krb5.rb                                                      Verified      2.0KB/  2.0KB
+✔︎ Bottle Manifest docbook (5.2_1)                                         Downloaded    2.6KB/  2.6KB
+✔︎ Bottle docbook (5.2_1)                                                  Downloaded    2.9MB/  2.9MB
+✔︎ API Source libpq.rb                                                     Verified      3.4KB/  3.4KB
+✔︎ Formula libpq (18.4)                                                    Verified     22.6MB/ 22.6MB
+✔︎ API Source libsodium.rb                                                 Verified      2.1KB/  2.1KB
+✔︎ Formula libsodium (1.0.22)                                              Verified      2.0MB/  2.0MB
+✔︎ API Source libzip.rb                                                    Verified      2.0KB/  2.0KB
+✔︎ Formula libzip (1.11.4)                                                 Verified    793.3KB/793.3KB
+✔︎ API Source net-snmp.rb                                                  Verified      2.5KB/  2.5KB
+✔︎ Patch configure-big_sur.diff                                            Verified    960.0 B/960.0 B
+✔︎ Formula net-snmp (5.9.5.2)                                              Verified      6.8MB/  6.8MB
+✔︎ API Source openldap.rb                                                  Verified      3.2KB/  3.2KB
+✔︎ Formula openldap (2.6.13)                                               Verified      6.5MB/  6.5MB
+✔︎ API Source httpd.rb                                                     Verified      6.7KB/  6.7KB
+✔︎ Formula httpd (2.4.67)                                                  Verified      7.5MB/  7.5MB
+✔︎ Formula php (8.5.6)                                                     Verified     14.4MB/ 14.4MB
+✔︎ Formula aom (3.14.0)
+✔︎ Formula krb5 (1.22.2)                                                   Verified      8.7MB/  8.7MB
+✔︎ Formula m4 (1.4.21)                                                     Verified      2.1MB/  2.1MB
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> Installing dependencies for php: apr, ca-certificates, apr-util, brotli, libnghttp2, httpd, m4, autoconf, libnghttp3, libngtcp2, libssh2, libidn2, curl, unixodbc, freetds, jpeg-turbo, sqlite, expat, python@3.14, libvmaf, aom, dav1d, libavif, libtiff, giflib, webp, gd, krb5, docbook, libpq, libsodium, libzip, net-snmp and openldap
+==> Installing php dependency: apr
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure
+
+==> make install
+🍺  /usr/local/Cellar/apr/1.7.6: 58 files, 1.5MB, built in 1 minute 33 seconds
+==> Installing php dependency: ca-certificates
+==> Pouring ca-certificates--2026-05-14.all.bottle.tar.gz
+==> Regenerating CA certificate bundle from keychain, this may take a while...
+🍺  /usr/local/Cellar/ca-certificates/2026-05-14: 4 files, 200.7KB
+==> Installing php dependency: apr-util
+==> Pouring apr-util--1.6.3_1.monterey.bottle.tar.gz
+🍺  /usr/local/Cellar/apr-util/1.6.3_1: 55 files, 895.6KB
+==> Installing php dependency: brotli
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DCMAKE_INSTALL_RPATH=@loader_path/../lib
+==> cmake --build build --verbose
+==> ctest --test-dir build --verbose
+==> cmake --install build
+==> cmake -S . -B build-static -DBUILD_SHARED_LIBS=OFF
+==> cmake --build build-static
+🍺  /usr/local/Cellar/brotli/1.2.0: 33 files, 2.0MB, built in 25 seconds
+==> Installing php dependency: libnghttp2
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --enable-lib-only
+==> make -C lib
+==> make -C lib install
+🍺  /usr/local/Cellar/libnghttp2/1.69.0: 14 files, 832.7KB, built in 31 seconds
+==> Installing php dependency: httpd
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --enable-layout=Slackware-FHS --sbindir=/usr/local/Cellar/httpd/2.4.67/bin --mandir=/usr/local/Cellar/httpd/2.
+==> make
+==> make install
+🍺  /usr/local/Cellar/httpd/2.4.67: 1,628 files, 32.4MB, built in 2 minutes 4 seconds
+==> Installing php dependency: m4
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure
+==> make
+==> make install
+🍺  /usr/local/Cellar/m4/1.4.21: 41 files, 1.3MB, built in 2 minutes 13 seconds
+==> Installing php dependency: autoconf
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --with-lispdir=/usr/local/Cellar/autoconf/2.73/share/emacs/site-lisp/autoconf
+==> make install
+🍺  /usr/local/Cellar/autoconf/2.73: 73 files, 3.8MB, built in 6 seconds
+==> Installing php dependency: libnghttp3
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DENABLE_LIB_ONLY=1
+==> cmake --build build
+==> cmake --install build
+🍺  /usr/local/Cellar/libnghttp3/1.15.0: 20 files, 599.1KB, built in 10 seconds
+==> Installing php dependency: libngtcp2
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-silent-rules
+==> make install
+🍺  /usr/local/Cellar/libngtcp2/1.22.1: 21 files, 1.3MB, built in 27 seconds
+==> Installing php dependency: libssh2
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-silent-rules --disable-examples-build --with-openssl --with-libz --with-libssl-prefix=/usr/local/opt/open
+==> make install
+🍺  /usr/local/Cellar/libssh2/1.11.1_1: 201 files, 1.3MB, built in 21 seconds
+==> Installing php dependency: libidn2
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-silent-rules --with-packager=Homebrew --with-libintl-prefix=/usr/local/opt/gettext
+==> make install
+🍺  /usr/local/Cellar/libidn2/2.3.8: 80 files, 920.1KB, built in 49 seconds
+==> Installing php dependency: curl
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-silent-rules --with-ssl=/usr/local/opt/openssl@3 --without-ca-bundle --without-ca-path --with-ca-fallback
+==> make install
+==> make install -C scripts
+🍺  /usr/local/Cellar/curl/8.20.0: 554 files, 4.6MB, built in 1 minute 57 seconds
+==> Installing php dependency: unixodbc
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-gui --enable-static --sysconfdir=/usr/local/etc
+==> make install
+🍺  /usr/local/Cellar/unixodbc/2.3.14: 46 files, 2.2MB, built in 1 minute 19 seconds
+==> Installing php dependency: freetds
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --with-tdsver=7.3 --mandir=/usr/local/Cellar/freetds/1.5.18/share/man --sysconfdir=/usr/local/etc --with-unixodbc=/
+==> make
+==> make install
+🍺  /usr/local/Cellar/freetds/1.5.18: 2,700 files, 25.1MB, built in 1 minute 21 seconds
+==> Installing php dependency: jpeg-turbo
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DWITH_JPEG8=1 -DCMAKE_EXE_LINKER_FLAGS=-Wl,-rpath,@loader_path/../lib
+==> cmake --build build
+==> ctest --test-dir build --rerun-failed --output-on-failure --parallel 8
+==> cmake --install build
+🍺  /usr/local/Cellar/jpeg-turbo/3.1.4.1: 47 files, 4.7MB, built in 2 minutes 4 seconds
+==> Installing php dependency: sqlite
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --enable-readline --disable-editline --enable-session --with-readline-cflags=-I/usr/local/opt/readline/include --wi
+==> make install
+🍺  /usr/local/Cellar/sqlite/3.53.1: 13 files, 5.3MB, built in 1 minute 6 seconds
+==> Installing php dependency: expat
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --mandir=/usr/local/Cellar/expat/2.8.1/share/man
+==> make install
+🍺  /usr/local/Cellar/expat/2.8.1: 23 files, 725.8KB, built in 23 seconds
+==> Installing php dependency: python@3.14
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> Patching
+==> Applying 3.13-sysconfig.diff
+==> ./configure --enable-ipv6 --datarootdir=/usr/local/Cellar/python@3.14/3.14.5/share --datadir=/usr/local/Cellar/python@3.14/3.14
+==> make
+==> make install PYTHONAPPSDIR=/usr/local/Cellar/python@3.14/3.14.5
+==> make frameworkinstallextras PYTHONAPPSDIR=/usr/local/Cellar/python@3.14/3.14.5/share/python@3.14
+==> /usr/local/Cellar/python@3.14/3.14.5/bin/python3.14 -m venv /private/tmp/pythonA3.14-20260520-34615-qouow5/Python-3.14.5/whl_bu
+==> /private/tmp/pythonA3.14-20260520-34615-qouow5/Python-3.14.5/whl_build/bin/pip3 install -v --no-binary :all: --no-index .
+==> /private/tmp/pythonA3.14-20260520-34615-qouow5/Python-3.14.5/whl_build/bin/pip3 install -v --no-binary :all: --no-index .
+==> /private/tmp/pythonA3.14-20260520-34615-qouow5/Python-3.14.5/whl_build/bin/pip3 wheel -v --no-binary :all: --no-index --wheel-d
+==> /private/tmp/pythonA3.14-20260520-34615-qouow5/Python-3.14.5/whl_build/bin/pip3 wheel -v --no-binary :all: --no-index --wheel-d
+==> /usr/local/Cellar/python@3.14/3.14.5/bin/python3.14 -Im ensurepip
+==> /usr/local/Cellar/python@3.14/3.14.5/bin/python3.14 -Im pip install -v --no-index --upgrade --isolated --target=/usr/local/Cell
+🍺  /usr/local/Cellar/python@3.14/3.14.5: 9,679 files, 239.5MB, built in 10 minutes 11 seconds
+==> Installing php dependency: libvmaf
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> meson setup build libvmaf
+==> meson compile -C build --verbose
+==> meson install -C build
+🍺  /usr/local/Cellar/libvmaf/3.1.0: 235 files, 8.0MB, built in 28 seconds
+==> Installing php dependency: aom
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B brewbuild -DCMAKE_INSTALL_RPATH=@loader_path/../lib -DENABLE_DOCS=OFF -DENABLE_EXAMPLES=ON -DENABLE_TESTDATA=OFF 
+==> cmake --build brewbuild
+
+==> cmake --install brewbuild
+🍺  /usr/local/Cellar/aom/3.14.0: 30 files, 12.7MB, built in 3 minutes 37 seconds
+==> Installing php dependency: dav1d
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> meson setup build
+==> meson compile -C build --verbose
+==> meson install -C build
+🍺  /usr/local/Cellar/dav1d/1.5.3: 16 files, 2.4MB, built in 2 minutes 31 seconds
+==> Installing php dependency: libavif
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DCMAKE_INSTALL_RPATH=@loader_path/../lib -DAVIF_CODEC_AOM=SYSTEM -DAVIF_BUILD_APPS=ON -DAVIF_CODEC_DAV1D=SYSTEM -DAVIF_B
+==> cmake --build build
+==> cmake --install build
+🍺  /usr/local/Cellar/libavif/1.4.1: 22 files, 1MB, built in 16 seconds
+==> Installing php dependency: libtiff
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-libdeflate --disable-webp --enable-zstd --enable-lzma --with-jpeg-include-dir=/usr/local/opt/jpeg-turbo/include --with-
+==> make install
+🍺  /usr/local/Cellar/libtiff/4.7.1_1: 488 files, 8.7MB, built in 38 seconds
+==> Installing php dependency: giflib
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> make all PREFIX=/usr/local/Cellar/giflib/6.1.3 LIBUTILSO=
+==> make install PREFIX=/usr/local/Cellar/giflib/6.1.3 LIBUTILSO=
+🍺  /usr/local/Cellar/giflib/6.1.3: 19 files, 558.8KB, built in 4 seconds
+==> Installing php dependency: webp
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DBUILD_SHARED_LIBS=ON -DCMAKE_INSTALL_RPATH=@loader_path/../lib
+==> cmake --build build
+==> cmake --install build
+==> cmake -S . -B static -DBUILD_SHARED_LIBS=OFF -DCMAKE_INSTALL_RPATH=@loader_path/../lib
+==> cmake --build static
+🍺  /usr/local/Cellar/webp/1.6.0: 64 files, 3MB, built in 46 seconds
+==> Installing php dependency: gd
+==> Pouring gd--2.3.3_6.monterey.bottle.tar.gz
+🍺  /usr/local/Cellar/gd/2.3.3_6: 34 files, 1.5MB
+==> Installing php dependency: krb5
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --disable-nls --disable-silent-rules --without-system-verto
+==> make
+==> make install
+🍺  /usr/local/Cellar/krb5/1.22.2: 163 files, 5.4MB, built in 1 minute 37 seconds
+==> Installing php dependency: docbook
+==> Pouring docbook--5.2_1.all.bottle.tar.gz
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/4.2/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/4.2/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/4.1.2/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/4.1.2/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/4.3/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/4.3/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/4.4/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/4.4/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/4.5/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/4.5/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/5.0/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/5.0/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/5.1/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/5.1/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --del file:///usr/local/opt/docbook/docbook/xml/5.2/catalog.xml /usr/local/etc/xml/catalog
+==> /usr/bin/xmlcatalog --noout --add nextCatalog  file:///usr/local/opt/docbook/docbook/xml/5.2/catalog.xml /usr/local/etc/xml/catalog
+🍺  /usr/local/Cellar/docbook/5.2_1: 258 files, 17.4MB
+==> Installing php dependency: libpq
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure --with-gssapi --with-libcurl --with-openssl --libdir=/usr/local/opt/libpq/lib --includedir=/usr/local/opt/libpq/include
+==> make
+==> make -C src/bin install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/local/Cell
+==> make -C src/include install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/local/
+==> make -C src/interfaces install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/loc
+==> make -C src/common install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/local/C
+==> make -C src/port install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/local/Cel
+==> make -C doc install libdir=/usr/local/Cellar/libpq/18.4/lib includedir=/usr/local/Cellar/libpq/18.4/include pkgincludedir=/usr/local/Cellar/l
+🍺  /usr/local/Cellar/libpq/18.4: 2,428 files, 35.2MB, built in 3 minutes 30 seconds
+==> Installing php dependency: libsodium
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> ./configure
+==> make check
+==> make install
+🍺  /usr/local/Cellar/libsodium/1.0.22: 88 files, 1.4MB, built in 1 minute 52 seconds
+==> Installing php dependency: libzip
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> cmake -S . -B build -DENABLE_GNUTLS=OFF -DENABLE_MBEDTLS=OFF -DBUILD_REGRESS=OFF -DBUILD_EXAMPLES=OFF -DENABLE_OPENSSL=OFF
+==> cmake --build build
+==> cmake --install build
+🍺  /usr/local/Cellar/libzip/1.11.4_1: 161 files, 878.4KB, built in 35 seconds
+==> Installing php dependency: net-snmp
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> Patching
+==> Applying configure-big_sur.diff
+==> ./configure --disable-debugging --enable-ipv6 --with-defaults --with-persistent-directory=/usr/local/var/db/net-snmp --with-logfile=/usr/loca
+==> make
+==> make install
+🍺  /usr/local/Cellar/net-snmp/5.9.5.2: 556 files, 15.4MB, built in 4 minutes 42 seconds
+==> Installing php dependency: openldap
+Warning: A newer Command Line Tools release is available.
+Update them from Software Update in System Preferences.
+
+If that doesn't show you any updates, run:
+  sudo rm -rf /Library/Developer/CommandLineTools
+  sudo xcode-select --install
+
+Alternatively, manually download them from:
+  https://developer.apple.com/download/all/.
+You should download the Command Line Tools for Xcode 14.2.
+
+
+
+This is a Tier 2 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-2
+You can report issues with Tier 2 configurations to Homebrew/* repositories!
+Read the above document before opening any issues or PRs.
+
+==> Patching
+==> Applying configure-big_sur.diff
+==> ./configure --sysconfdir=/usr/local/etc --localstatedir=/usr/local/var --enable-accesslog --enable-auditlog --enable-bdb=no --enable-constrai
+==> make install SOELIM=soelim
+🍺  /usr/local/Cellar/openldap/2.6.13: 305 files, 8.5MB, built in 1 minute 44 seconds
+==> Installing php
+==> ./configure --localstatedir=/usr/local/var --sysconfdir=/usr/local/etc/php/8.5 --with-config-file-path=/usr/local/etc/php/8.5 --with-config-f
+==> make
+==> make install
+Warning: The post-install step did not complete successfully
+You can try again using:
+  brew postinstall php
+Warning: Removed Sorbet lines from backtrace!
+Rerun with `--verbose` to see the original backtrace
+==> Caveats
+To enable PHP in Apache add the following to httpd.conf and restart Apache:
+    LoadModule php_module /usr/local/opt/php/lib/httpd/modules/libphp.so
+
+    <FilesMatch \.php$>
+        SetHandler application/x-httpd-php
+    </FilesMatch>
+
+Finally, check DirectoryIndex includes index.php
+    DirectoryIndex index.php index.html
+
+The php.ini and php-fpm.ini file can be found in:
+    /usr/local/etc/php/8.5/
+
+To start php now and restart at login:
+  brew services start php
+Or, if you don't want/need a background service you can just run:
+  /usr/local/opt/php/sbin/php-fpm --nodaemonize
+==> Summary
+🍺  /usr/local/Cellar/php/8.5.6: 527 files, 126.6MB, built in 5 minutes 59 seconds
+==> Running `brew cleanup php`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+==> php
+To enable PHP in Apache add the following to httpd.conf and restart Apache:
+    LoadModule php_module /usr/local/opt/php/lib/httpd/modules/libphp.so
+
+    <FilesMatch \.php$>
+        SetHandler application/x-httpd-php
+    </FilesMatch>
+
+Finally, check DirectoryIndex includes index.php
+    DirectoryIndex index.php index.html
+
+The php.ini and php-fpm.ini file can be found in:
+    /usr/local/etc/php/8.5/
+
+To start php now and restart at login:
+  brew services start php
+Or, if you don't want/need a background service you can just run:
+  /usr/local/opt/php/sbin/php-fpm --nodaemonize
+                                                                                                                                                 
+php-crm-mini git:main  3619s

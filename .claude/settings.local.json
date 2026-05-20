@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php database/seed.php)",
+      "Bash(ls /usr/local/bin/php* /opt/homebrew/bin/php* 2>/dev/null)",
+      "Read(//usr/local/bin/**)",
+      "Bash(find /opt /usr/local /usr -name \"php\" -type f 2>/dev/null | head -5)",
+      "Read(//opt/**)",
+      "Bash(sw_vers)",
+      "Bash(php --version)",
+      "Bash(brew --version)",
+      "Bash(brew tap *)",
+      "Bash(brew install *)",
+      "Bash(php -m)",
+      "Bash(php -r \"echo phpversion\\('pdo_sqlite'\\) ? 'PDO SQLite: OK' : 'PDO SQLite: MISSING'; echo PHP_EOL;\")"
+    ]
+  }
+}
